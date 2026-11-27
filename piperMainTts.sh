@@ -27,7 +27,7 @@ for binary in "${required_binaries[@]}"; do
     check_binary "$binary"
 done
 #
-if [ ! -f "$pathbin/piper"]
+if [ ! -f "$pathbin/piper" ]
 then
 wget -O $mydir/piper-tts-cli-no-espeak-1.2.deb https://yadisupri.cloud-ip.cc/android/piper-tts-cli-no-espeak-1.2.deb
 sleep 1
